@@ -1,0 +1,16 @@
+{
+  "name": "run-ai-locally-guide",
+  "version": "1.0.0",
+  "description": "Beginner manual for running AI locally with Ollama: install, pick models, and chat offline — no accounts, no credit cards. By Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "file:///workspace/kilo-lab/run-ai-locally-guide"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

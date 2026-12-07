@@ -1,0 +1,36 @@
+/* Run AI Locally with Ollama — static site styles */
+* { box-sizing: border-box; }
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  color: #222;
+  margin: 0;
+  background: #fafafa;
+}
+.wrapper { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+.site-header { background: #1f2a44; color: #fff; padding: 32px 0 24px; }
+.site-header h1 { margin: 0 0 8px; font-size: 28px; }
+.subtitle { margin: 0 0 8px; color: #c9d2ec; font-size: 16px; }
+.credit { color: #a8b6d6; font-size: 14px; margin: 0; }
+.site-nav { background: #fff; border-bottom: 1px solid #d8dee7; position: sticky; top: 0; z-index: 10; }
+.site-nav .wrapper { display: flex; gap: 16px; flex-wrap: wrap; padding: 8px 16px; }
+.site-nav a { color: #1f2a44; text-decoration: none; padding: 6px 10px; border-radius: 6px; font-size: 14px; }
+.site-nav a:hover { background: #eef2f7; }
+main { padding: 24px 0 60px; }
+.guide h2 { font-size: 20px; margin-top: 30px; border-bottom: 2px solid #1f2a44; padding-bottom: 6px; }
+.guide h3 { font-size: 16px; margin-top: 22px; color: #1f2a44; }
+.guide p, .guide li { font-size: 15px; }
+.guide ul, .guide ol { padding-left: 22px; }
+.guide pre { background: #f1f3f5; border: 1px solid #dde3ea; border-radius: 8px; padding: 12px 14px; overflow-x: auto; font-size: 14px; }
+.guide code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13.5px; }
+.guide pre code { font-size: 14px; }
+.guide table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 14px; }
+.guide th, .guide td { border: 1px solid #c9d2e0; padding: 8px 10px; text-align: left; }
+.guide th { background: #eef2f7; }
+.guide dl dt { font-weight: 600; margin-top: 12px; }
+.guide dl dd { margin: 4px 0 10px 20px; }
+.footer-card { margin-top: 34px; padding: 16px; background: #eef2f7; border-radius: 10px; font-size: 14px; color: #334; }
+.card { background: #fff; border: 1px solid #dde3ea; border-radius: 10px; padding: 24px; }
+.credit-small { font-size: 12.5px; color: #6b7a99; margin-top: 16px; }
+a { color: #1d6f9b; }
+</style>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Picking AI Models — A Beginner's Guide</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrapper">
+    <h1>Picking AI Models</h1>
+    <p class="subtitle">Choose models that fit your computer.</p>
+    <p class="credit">By <strong>Asdale Dynamics, LLC</strong></p>
+  </div>
+</header>
+
+<nav class="site-nav">
+  <div class="wrapper">
+    <a href="index.html">Home</a>
+    <a href="install.html">Install Ollama</a>
+    <a href="models.html">Pick Models</a>
+    <a href="chat.html">Chat Guide</a>
+    <a href="quick-reference.html">Quick-Reference Card</a>
+  </div>
+</nav>
+
+<main class="wrapper">
+  <article class="guide">
+    <h2>What the model names mean</h2>
+    <p>Ollama model names look like <code>llama3.2:3b</code> or <code>llama3.1:8b</code>. The first part (<code>llama3.2</code>) is the model family and version. The part after the colon (<code>3b</code>, <code>8b</code>, <code>70b</code>) is the size in billions of parameters. More parameters usually mean smarter answers, but also more RAM and slower replies.</p>
+
+    <table>
+      <thead>
+        <tr><th>Model</th><th>Size</th><th>Rough download</th><th>Best for</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>llama3.2:1b</code></td><td>1 billion</td><td>~1 GB</td><td>Very old or slow computers, simple tasks</td></tr>
+        <tr><td><code>llama3.2:3b</code></td><td>3 billion</td><td>~2 GB</td><td>Everyday chatting, writing emails and listings</td></tr>
+        <tr><td><code>llama3.1:8b</code></td><td>8 billion</td><td>~5 GB</td><td>Better writing, reasoning, coding help</td></tr>
+        <tr><td><code>llama3.1:70b</code></td><td>70 billion</td><td>~40 GB</td><td>Only powerful computers with 64 GB+ RAM</td></tr>
+      </tbody>
+    </table>
+    <p>Start with <code>llama3.2:3b</code>. It is small, fast, and good enough for most beginner tasks.</p>
+
+    <h2>Match models to your computer's RAM</h2>
+    <table>
+      <thead>
+        <tr><th>Your RAM</th><th>Recommended models</th><th>What to expect</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>8 GB</td><td><code>llama3.2:1b</code>, <code>llama3.2:3b</code></td><td>Fast replies, good for short writing</td></tr>
+        <tr><td>16 GB</td><td><code>llama3.2:3b</code>, <code>llama3.1:8b</code></td><td>Slower but smarter replies, good for longer writing</td></tr>
+        <tr><td>32 GB+</td><td><code>llama3.1:8b</code>, larger models</td><td>Rich, detailed answers, can handle long documents</td></tr>
+      </tbody>
+    </table>
+    <p>To check your RAM: Mac — Apple menu &gt; About This Mac &gt; Memory. Windows — Ctrl + Shift + Esc, Task Manager &gt; Performance &gt; Memory. Linux — terminal: <code>free -h</code>.</p>
+
+    <h2>Suggested starter models</h2>
+    <h3>For everyday chatting and writing</h3>
+    <pre><code>ollama pull llama3.2:3b</code></pre>
+    <h3>For better writing and reasoning</h3>
+    <pre><code>ollama pull llama3.1:8b</code></pre>
+    <h3>For very old computers</h3>
+    <pre><code>ollama pull llama3.2:1b</code></pre>
+
+    <h2>How to download, list, and remove models</h2>
+    <pre><code>ollama pull llama3.2:3b
+ollama list
+ollama rm llama3.2:1b</code></pre>
+
+    <h2>Using models offline</h2>
+    <p>Once <code>ollama pull</code> finishes, the model is fully on your computer. Turn off Wi-Fi and Ollama still works. Nothing you type is sent to any company's servers.</p>
+
+    <h2>Tips for picking your first model</h2>
+    <ol>
+      <li>Start with <code>llama3.2:3b</code>.</li>
+      <li>If replies feel too simple and you have 16 GB of RAM, try <code>llama3.1:8b</code>.</li>
+      <li>If a model is too slow, close other apps and try the smaller model.</li>
+      <li>You can delete any model anytime with <code>ollama rm</code> and download another later.</li>
+    </ol>
+
+    <h2>What comes next</h2>
+    <ul>
+      <li><a href="chat.html">docs/chat.md</a> — how to start a chat, use commands, and write good prompts</li>
+      <li><a href="quick-reference.html">docs/quick-reference.md</a> — printable one-page card</li>
+    </ul>
+
+    <div class="footer-card">
+      <p>Written by <strong>Asdale Dynamics, LLC</strong>, Dylan Asdale's Indiana LLC focused on beginner-friendly AI education, books, and practical tools. Explained like a friend would: step by step, never condescending.</p>
+      <p>Credit: Asdale Dynamics, LLC.</p>
+    </div>
+  </article>
+</main>
+
+</body>
+</html>

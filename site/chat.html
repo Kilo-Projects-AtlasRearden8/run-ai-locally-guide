@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chatting with Your Local AI — Everyday Use</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrapper">
+    <h1>Chatting with Your Local AI</h1>
+    <p class="subtitle">Everyday prompts, commands, and real examples.</p>
+    <p class="credit">By <strong>Asdale Dynamics, LLC</strong></p>
+  </div>
+</header>
+
+<nav class="site-nav">
+  <div class="wrapper">
+    <a href="index.html">Home</a>
+    <a href="install.html">Install Ollama</a>
+    <a href="models.html">Pick Models</a>
+    <a href="chat.html">Chat Guide</a>
+    <a href="quick-reference.html">Quick-Reference Card</a>
+  </div>
+</nav>
+
+<main class="wrapper">
+  <article class="guide">
+    <h2>Starting a chat</h2>
+    <p>Open your terminal (Mac or Linux) or PowerShell (Windows) and type:</p>
+    <pre><code>ollama run llama3.2:3b</code></pre>
+    <p>You will see a prompt:</p>
+    <pre><code>&gt;&gt;&gt; </code></pre>
+    <p>Type your message and press Enter. Example session:</p>
+    <pre><code>&gt;&gt;&gt; Explain how a microwave works in two sentences.
+A microwave uses electromagnetic waves to make water molecules in food vibrate, which creates heat and warms your meal.
+&gt;&gt;&gt; /bye</code></pre>
+    <p>Type <code>/bye</code> or press <code>Ctrl</code> and <code>D</code> to exit. The model stays on your computer for next time.</p>
+
+    <h2>Useful chat commands</h2>
+    <table>
+      <thead>
+        <tr><th>Command</th><th>What it does</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>/bye</code></td><td>Exit the chat</td></tr>
+        <tr><td><code>/set</code></td><td>Show or change chat settings</td></tr>
+        <tr><td><code>/show</code></td><td>Show information about the current model</td></tr>
+        <tr><td><code>/help</code></td><td>Show a list of commands</td></tr>
+      </tbody>
+    </table>
+    <p>Start a chat with a style:</p>
+    <pre><code>ollama run llama3.2:3b --system "You are a helpful assistant who writes short, friendly eBay listing titles."</code></pre>
+
+    <h2>Writing prompts that work</h2>
+    <p>Be clear, give a little context, and say what you want back.</p>
+    <p><strong>Bad prompt:</strong> <code>listing</code><br>
+    <strong>Better prompt:</strong> <code>Write a 30-word eBay title and description for a used stainless steel KitchenAid mixer, beige, works great, includes bowl.</code></p>
+    <p>Tips: mention item condition, say who it is for, ask for a length, ask for a tone. If the first answer is not right, follow up: <code>Make it shorter</code>, <code>Make it more enthusiastic</code>.</p>
+
+    <h2>Real examples</h2>
+    <h3>eBay reseller: writing a listing</h3>
+    <pre><code>&gt;&gt;&gt; Write a friendly eBay title and a two-sentence description for a used Canon PowerShot camera, works great, includes battery and charger, minor scuff on the lens.
+Title: Canon PowerShot Digital Camera - Works Great, Includes Battery &amp; Charger
+Description: Tested and working perfectly. Comes with battery and charger. There is a minor scuff on the lens that does not affect photos. Ships fast from Indiana.</code></pre>
+
+    <h3>Author: drafting a book blurb</h3>
+    <pre><code>&gt;&gt;&gt; I wrote a memoir about working night shifts as a nurse. Write a warm back-cover blurb, under 100 words, for readers who like honest healthcare stories.</code></pre>
+
+    <h3>Everyday helper: explaining something</h3>
+    <pre><code>&gt;&gt;&gt; Explain how a microwave works, like I am ten years old, in three sentences.</code></pre>
+
+    <h2>Saving your conversations</h2>
+    <p>Ollama chats live in the terminal. When you type <code>/bye</code>, the conversation is gone from the screen. Select the text in your terminal, copy it, and paste it into a text file or notes app. Keep a small file called <code>prompts.txt</code> with your favorite prompts.</p>
+
+    <h2>Common problems</h2>
+    <dl>
+      <dt>The model gives weird or short answers.</dt>
+      <dd>Try a bigger model (<code>llama3.1:8b</code>) if you have the RAM, or rephrase your prompt with more detail.</dd>
+      <dt>It takes a long time to reply.</dt>
+      <dd>Close other apps and try the smaller model.</dd>
+      <dt>I want to start over with a blank conversation.</dt>
+      <dd>Type <code>/bye</code>, then run <code>ollama run llama3.2:3b</code> again.</dd>
+    </dl>
+
+    <h2>What comes next</h2>
+    <ul>
+      <li><a href="models.html">docs/models.md</a> — picking models</li>
+      <li><a href="quick-reference.html">docs/quick-reference.md</a> — printable card</li>
+    </ul>
+
+    <div class="footer-card">
+      <p>Written by <strong>Asdale Dynamics, LLC</strong>, Dylan Asdale's Indiana LLC focused on beginner-friendly AI education, books, and practical tools. Explained like a friend would: step by step, never condescending.</p>
+      <p>Credit: Asdale Dynamics, LLC.</p>
+    </div>
+  </article>
+</main>
+
+</body>
+</html>

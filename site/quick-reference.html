@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quick-Reference Card — Run AI Locally with Ollama</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrapper">
+    <h1>Quick-Reference Card</h1>
+    <p class="subtitle">Print this page and tape it to your monitor.</p>
+    <p class="credit">By <strong>Asdale Dynamics, LLC</strong></p>
+  </div>
+</header>
+
+<nav class="site-nav">
+  <div class="wrapper">
+    <a href="index.html">Home</a>
+    <a href="install.html">Install Ollama</a>
+    <a href="models.html">Pick Models</a>
+    <a href="chat.html">Chat Guide</a>
+    <a href="quick-reference.html">Quick-Reference Card</a>
+  </div>
+</nav>
+
+<main class="wrapper">
+  <article class="guide card">
+    <h2>Run AI Locally with Ollama — Quick Reference</h2>
+    <p>All commands work in your terminal (Mac/Linux) or PowerShell (Windows).</p>
+
+    <h3>Install Ollama</h3>
+    <pre><code># Mac (Homebrew)
+brew install ollama
+ollama serve &amp;
+
+# Linux
+curl -fsSL https://ollama.com/install.sh | sh
+ollama serve &amp;
+
+# Windows: download the installer from https://ollama.com</code></pre>
+
+    <h3>Check it works</h3>
+    <pre><code>ollama --version</code></pre>
+
+    <h3>Download a model (once per model)</h3>
+    <pre><code>ollama pull llama3.2:3b      # small, fast (~2 GB)
+ollama pull llama3.1:8b        # better writing (~5 GB, 16 GB RAM)</code></pre>
+
+    <h3>List and remove models</h3>
+    <pre><code>ollama list
+ollama rm &lt;model-name&gt;</code></pre>
+
+    <h3>Start a chat</h3>
+    <pre><code>ollama run llama3.2:3b</code></pre>
+    <p>Inside a chat (<code>&gt;&gt;&gt;</code>):</p>
+    <table>
+      <tr><th>Command</th><th>Meaning</th></tr>
+      <tr><td><code>/bye</code></td><td>Exit the chat</td></tr>
+      <tr><td><code>Ctrl + D</code></td><td>Also exits the chat</td></tr>
+      <tr><td><code>/help</code></td><td>List chat commands</td></tr>
+    </table>
+
+    <h3>Chat with a style</h3>
+    <pre><code>ollama run llama3.2:3b --system "You write short, friendly eBay listing titles."</code></pre>
+
+    <h3>Work offline</h3>
+    <p>After <code>ollama pull</code>, turn off Wi-Fi. Everything runs on your computer. Nothing you type leaves your machine.</p>
+
+    <h3>Model cheat sheet</h3>
+    <table>
+      <tr><th>Model</th><th>RAM</th><th>Download</th><th>Best for</th></tr>
+      <tr><td><code>llama3.2:1b</code></td><td>8 GB</td><td>~1 GB</td><td>Old computers, simple tasks</td></tr>
+      <tr><td><code>llama3.2:3b</code></td><td>8 GB</td><td>~2 GB</td><td>Everyday chat and writing</td></tr>
+      <tr><td><code>llama3.1:8b</code></td><td>16 GB</td><td>~5 GB</td><td>Better writing and reasoning</td></tr>
+    </table>
+
+    <h3>More help</h3>
+    <ul>
+      <li><a href="install.html">docs/install.md</a> — full install guide</li>
+      <li><a href="models.html">docs/models.md</a> — picking models</li>
+      <li><a href="chat.html">docs/chat.md</a> — chatting and prompts</li>
+      <li><a href="index.html">Home</a> — full manual</li>
+    </ul>
+
+    <p class="credit-small">Credit: Asdale Dynamics, LLC.</p>
+  </article>
+</main>
+
+</body>
+</html>

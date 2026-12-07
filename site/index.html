@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Run AI Locally with Ollama — Beginner Manual</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrapper">
+    <h1>Run AI Locally with Ollama</h1>
+    <p class="subtitle">Install, pick models, and chat offline — no accounts, no credit cards.</p>
+    <p class="credit">By <strong>Asdale Dynamics, LLC</strong> — plain-English AI education for beginners.</p>
+  </div>
+</header>
+
+<nav class="site-nav">
+  <div class="wrapper">
+    <a href="index.html">Home</a>
+    <a href="install.html">Install Ollama</a>
+    <a href="models.html">Pick Models</a>
+    <a href="chat.html">Chat Guide</a>
+    <a href="quick-reference.html">Quick-Reference Card</a>
+  </div>
+</nav>
+
+<main class="wrapper">
+  <article class="guide">
+    <h2>Who this is for</h2>
+    <p>Anyone curious about AI who does not want to pay $20+/month, hand over a credit card, or upload personal notes to a cloud service. Great for eBay and Amazon resellers writing listings, authors drafting chapters, healthcare workers exploring AI education, and anyone who values privacy.</p>
+
+    <h2>What you need</h2>
+    <ul>
+      <li>A computer (Mac, Windows, or Linux) made in roughly the last 8–10 years</li>
+      <li>At least 8 GB of RAM (16 GB recommended for the better models)</li>
+      <li>About 4–8 GB of free disk space per model</li>
+      <li>Internet only for the first download; after that, everything runs offline</li>
+    </ul>
+
+    <h2>Usage — get started in ten minutes</h2>
+    <p>Copy and paste these commands:</p>
+
+    <h3>1. Install Ollama</h3>
+    <p><strong>Mac:</strong></p>
+    <pre><code>brew install ollama
+ollama serve &</code></pre>
+    <p>Or download the Mac app from <a href="https://ollama.com">https://ollama.com</a> and drag it into Applications.</p>
+
+    <p><strong>Windows:</strong></p>
+    <ol>
+      <li>Download the Windows installer from <a href="https://ollama.com">https://ollama.com</a></li>
+      <li>Run it and finish the setup wizard</li>
+      <li>Open PowerShell and type:</li>
+    </ol>
+    <pre><code>ollama --version</code></pre>
+
+    <p><strong>Linux:</strong></p>
+    <pre><code>curl -fsSL https://ollama.com/install.sh | sh</code></pre>
+    <p>Then start the service:</p>
+    <pre><code>ollama serve &</code></pre>
+
+    <h3>2. Check Ollama is running</h3>
+    <pre><code>ollama --version</code></pre>
+    <p>You should see a version number like <code>0.5.5</code>.</p>
+
+    <h3>3. Download your first model</h3>
+    <pre><code>ollama pull llama3.2:3b</code></pre>
+    <p>This downloads about 2 GB. You only need to do this once.</p>
+
+    <h3>4. Chat with your model</h3>
+    <pre><code>ollama run llama3.2:3b</code></pre>
+    <p>Type a message and press Enter. When you are done, type <code>/bye</code> or press <code>Ctrl+D</code>.</p>
+
+    <h3>5. Try a bigger model (optional)</h3>
+    <pre><code>ollama pull llama3.1:8b
+ollama run llama3.1:8b</code></pre>
+
+    <h2>Where to go next</h2>
+    <ul>
+      <li><a href="install.html">docs/install.md</a> — detailed step-by-step install for Mac, Windows, and Linux</li>
+      <li><a href="models.html">docs/models.md</a> — how to pick the right model for your computer</li>
+      <li><a href="chat.html">docs/chat.md</a> — everyday chatting, saving conversations, and common commands</li>
+      <li><a href="quick-reference.html">docs/quick-reference.md</a> — printable one-page quick-reference card</li>
+    </ul>
+
+    <div class="footer-card">
+      <p><strong>Credits and license</strong></p>
+      <p>Created by <strong>Asdale Dynamics, LLC</strong> — beginner-friendly AI education, books, and practical tools. Learn more at dylanasdale.github.io and in <em>The Massive AI Manual</em> by Dylan Asdale.</p>
+      <p>This manual is licensed under the <a href="../LICENSE">MIT License</a>.</p>
+      <p>Copyright (c) 2026 Asdale Dynamics, LLC</p>
+    </div>
+  </article>
+</main>
+
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Installing Ollama — Step by Step</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrapper">
+    <h1>Installing Ollama</h1>
+    <p class="subtitle">Step-by-step install for Mac, Windows, and Linux.</p>
+    <p class="credit">By <strong>Asdale Dynamics, LLC</strong></p>
+  </div>
+</header>
+
+<nav class="site-nav">
+  <div class="wrapper">
+    <a href="index.html">Home</a>
+    <a href="install.html">Install Ollama</a>
+    <a href="models.html">Pick Models</a>
+    <a href="chat.html">Chat Guide</a>
+    <a href="quick-reference.html">Quick-Reference Card</a>
+  </div>
+</nav>
+
+<main class="wrapper">
+  <article class="guide">
+    <h2>Before you start: what your computer needs</h2>
+    <p>Ollama is the free, open-source program that lets you run AI models on your own computer. Think of it like a music player, except instead of playing songs it runs AI models you download once and keep forever. Nothing you type ever leaves your machine unless you choose to share it.</p>
+    <ul>
+      <li>A Mac, Windows PC, or Linux computer from roughly the last 8 to 10 years</li>
+      <li>At least 8 GB of RAM. With 8 GB, stick to the smaller models. With 16 GB or more, you can run the better ones.</li>
+      <li>About 4 to 8 GB of free disk space for each model you download</li>
+      <li>Internet access for the first download only. After a model is on your computer, Ollama runs it entirely offline.</li>
+    </ul>
+
+    <h2>Step 1: Download and install Ollama</h2>
+
+    <h3>On Mac</h3>
+    <p><strong>Option A — Homebrew (if you already use Terminal)</strong><br>
+    Open Terminal and paste:</p>
+    <pre><code>brew install ollama</code></pre>
+    <p>When it finishes, start Ollama in the background:</p>
+    <pre><code>ollama serve &</code></pre>
+    <p><strong>Option B — Mac app (easiest if you are not comfortable with Terminal)</strong></p>
+    <ol>
+      <li>Go to <a href="https://ollama.com">https://ollama.com</a> in your web browser.</li>
+      <li>Click the download button for Mac.</li>
+      <li>Open the downloaded file and drag Ollama into your Applications folder.</li>
+      <li>Open Ollama from Launchpad or Spotlight. You will see an Ollama icon in your menu bar at the top right of the screen.</li>
+    </ol>
+    <p>To check that it worked, open Terminal and type:</p>
+    <pre><code>ollama --version</code></pre>
+
+    <h3>On Windows</h3>
+    <ol>
+      <li>Go to <a href="https://ollama.com">https://ollama.com</a> in your web browser.</li>
+      <li>Click the download button for Windows.</li>
+      <li>Open the downloaded installer (usually <code>OllamaSetup.exe</code>).</li>
+      <li>Follow the setup wizard. Accept the defaults and click Install.</li>
+      <li>When it finishes, Ollama starts automatically and puts an icon in your system tray.</li>
+      <li>Open PowerShell — press the Windows key, type PowerShell, and press Enter.</li>
+      <li>Type:</li>
+    </ol>
+    <pre><code>ollama --version</code></pre>
+
+    <h3>On Linux</h3>
+    <p>Open a terminal and run the official install script:</p>
+    <pre><code>curl -fsSL https://ollama.com/install.sh | sh</code></pre>
+    <p>Then start the service:</p>
+    <pre><code>ollama serve &</code></pre>
+    <p>Check the version:</p>
+    <pre><code>ollama --version</code></pre>
+
+    <h2>Step 2: Make sure Ollama is running</h2>
+    <p>Quick test in any terminal or PowerShell:</p>
+    <pre><code>ollama --version</code></pre>
+    <p>If you get a version number, Ollama is installed and reachable.</p>
+
+    <h2>Step 3: Download your first model</h2>
+    <p>In your terminal or PowerShell, type:</p>
+    <pre><code>ollama pull llama3.2:3b</code></pre>
+    <p>This downloads about 2 GB. You only have to download each model once. When it finishes, you will see <code>success</code>.</p>
+
+    <h2>Step 4: Start chatting</h2>
+    <pre><code>ollama run llama3.2:3b</code></pre>
+    <p>Type anything and press Enter:</p>
+    <pre><code>&gt;&gt;&gt; Explain how a microwave works in two sentences.</code></pre>
+    <p>When you are finished, type <code>/bye</code> or press <code>Ctrl</code> and <code>D</code> at the same time.</p>
+
+    <h2>Troubleshooting</h2>
+    <dl>
+      <dt><code>ollama: command not found</code></dt>
+      <dd>Restart your terminal (or computer on Windows) after installing, then try again.</dd>
+      <dt>Downloading the model feels stuck</dt>
+      <dd>Leave it running; large models take time depending on your internet speed.</dd>
+      <dt>"Cannot connect to Ollama"</dt>
+      <dd>Ollama is not running. Start it (<code>ollama serve &amp;</code> on Mac/Linux terminal installs, or open the Ollama app on Mac/Windows) and try again.</dd>
+    </dl>
+
+    <h2>What comes next</h2>
+    <ul>
+      <li><a href="models.html">docs/models.md</a> — how to pick models that match your computer's memory</li>
+      <li><a href="chat.html">docs/chat.md</a> — everyday commands, saving conversations, and useful prompts</li>
+      <li><a href="quick-reference.html">docs/quick-reference.md</a> — printable one-page card</li>
+    </ul>
+
+    <div class="footer-card">
+      <p>Written by <strong>Asdale Dynamics, LLC</strong>, Dylan Asdale's Indiana LLC focused on beginner-friendly AI education, books, and practical tools. Explained like a friend would: step by step, never condescending.</p>
+      <p>Credit: Asdale Dynamics, LLC.</p>
+    </div>
+  </article>
+</main>
+
+</body>
+</html>
